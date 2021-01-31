@@ -1,5 +1,3 @@
-# Standup Meeting
-
 ### Week 2 - meeting #1
 
 - Participant: everybody
