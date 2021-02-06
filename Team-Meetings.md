@@ -40,3 +40,20 @@
 #### What we will doing
 
 - Meeting with TA for sprint 1 evaluation
+---
+
+### Week 3 - meeting #3
+
+- Participant: everybody
+- Date: Friday February 5, 2021
+- Time: 10:00 pm
+
+#### What we have been doing
+- Prepare for sprint 2
+- Distribute features/user stories to members
+- Finished project proposal slides
+- Prepare for project proposal presentation
+
+
+#### What we will doing
+- Start working on sprint 2 features
