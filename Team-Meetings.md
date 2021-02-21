@@ -1,12 +1,12 @@
 ### Week 2 - meeting #1
 
 - Participant: everybody
-- Date: Tuesday January 26, 2021
+- Date: Tuesday, January 26, 2021
 - Time: 10:00 pm
 
 #### What we have been doing
 
-- Discuss about project framework: Proceed with **Flutter** (_Dart programming language_)
+- Discuss project framework: Proceed with **Flutter** (_Dart programming language_)
 - Discuss project idea: Focus Application with cool features
 - Agreed on App name: tubtrunk - pixel and focus app
 
@@ -20,11 +20,11 @@
 ### Week 2 - meeting #2
 
 - Participant:
-- Date: Sunday January 31, 2021
+- Date: Sunday, January 31, 2021
 - Time: 9:00 am
 
 #### What we have been doing
-- Introducing new member
+- Introducing a new member
 - Application's features: **5 core features**
     - Focus Timer
     - Reward System
@@ -32,7 +32,7 @@
     - User Sharing
     - Leaderboard/Achievement
 - Creating user stories
-- Distributing/assigning tasks for each members
+- Distributing/assigning tasks for each member
 - Researching/learning about Flutter
 - Setting up Github repo
 - Finishing sprint 1 requirements
@@ -57,3 +57,22 @@
 
 #### What we will doing
 - Start working on sprint 2 features
+---
+
+### Reading Week - meeting #4
+
+- Participant: everybody
+- Date: Sunday, February 21, 2021
+- Time: 2:00 pm
+
+#### What we have been doing
+- Feature 1 and 2 is in progress
+- Created Landing screen and App logo
+- UI for the main page, navigation bar
+- Update Points and Risks for user story in Sprint 2
+
+#### What we will doing
+- Finish feature 1 and 2
+- Create tests and CI
+- Start working on some user story of feature 3
+---
