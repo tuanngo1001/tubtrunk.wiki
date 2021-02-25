@@ -76,3 +76,19 @@
 - Create tests and CI
 - Start working on some user story of feature 3
 ---
+
+### Week 5 - meeting #5
+
+- Participant: everybody
+- Date: Wednesday, February 24, 2021
+- Time: 3:00 pm
+
+#### What we have been doing
+- Integrate feature 1 and 2 together
+- Finish user stories/tasks left to close feature 1 and 2
+- Working on user stories of feature 3
+- Drawing diagrams for the project: architecture diagrams, user story diagrams,...
+
+#### What we will doing
+- Start working on Tests and CI
+- Meeting with TA to evaluate sprint 2
