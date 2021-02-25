@@ -1,0 +1,1 @@
+![](https://media.discordapp.net/attachments/801156787235192856/814363079755300894/System_architecture_design.png)
