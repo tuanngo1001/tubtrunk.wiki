@@ -1,0 +1,11 @@
+- [[Home]]
+- Meetings
+  - [[Team Meetings]]
+  - [[Customer Meetings]]
+- Diagrams
+  - [[System Architecture Design]]
+  - [[Class Diagram]]
+  - [[User Story Diagrams]]
+- Testing Plan
+  - [[Testing Plan]]
+  - Github Actions for CI
