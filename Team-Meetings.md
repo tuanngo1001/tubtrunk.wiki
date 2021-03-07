@@ -116,5 +116,11 @@
 - Time: 8:00 pm
 
 #### What we have been doing
+- Viewing Login UI, change App theme colours
+- Fixing bug from timer screen
+- Distribute works for team members
 
 #### What we will doing
+- Fix all remaining bugs from old features
+- Creating Login/Signup mechanism
+- Working on the Statistic and Networking features
