@@ -92,3 +92,29 @@
 #### What we will doing
 - Start working on Tests and CI
 - Meeting with TA to evaluate sprint 2
+---
+
+### Week 5 - meeting #6
+
+- Participant: everybody
+- Date: Saturday, February 27, 2021
+- Time: 9:30 pm
+
+#### What we have been doing
+- Finish features for sprint 2
+- Planning for sprint 3
+
+#### What we will doing
+- Fixing existing bugs on the system
+- Creating Login UI
+---
+
+### Week 6 - meeting #7
+
+- Participant: everybody
+- Date: Saturday, March 6, 2021
+- Time: 8:00 pm
+
+#### What we have been doing
+
+#### What we will doing
