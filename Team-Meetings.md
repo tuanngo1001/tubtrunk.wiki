@@ -124,3 +124,35 @@
 - Fix all remaining bugs from old features
 - Creating Login/Signup mechanism
 - Working on the Statistic and Networking features
+---
+
+### Week 7 - meeting #8
+
+- Participant: everybody
+- Date: Saturday, March 13, 2021
+- Time: 9:00 pm
+
+#### What we have been doing
+- Viewing Login UI
+- Distribute works for team members
+
+#### What we will doing
+- Adding Login/Signup script to backend
+- Finishing the Statistic and Networking's User stories
+---
+
+### Week 8 - meeting #9
+
+- Participant: everybody
+- Date: Thursday, March 18, 2021
+- Time: 1:00 pm
+
+#### What we have been doing
+- Finished login/signup/logout screen
+- Fixing bug for logout screen
+- Finished statistic feature
+
+#### What we will doing
+- Working on sharing mechanism
+- Start Leaderboard/Achievement features
+- Working on testing
