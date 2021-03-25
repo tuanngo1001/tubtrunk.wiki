@@ -156,3 +156,35 @@
 - Working on sharing mechanism
 - Start Leaderboard/Achievement features
 - Working on testing
+---
+
+### Week 8 - meeting #10
+
+- Participant: everybody
+- Date: Sunday, March 21, 2021
+- Time: 9:00 pm
+
+#### What we have been doing
+- Creating tests
+- Finalize feature 4
+
+#### What we will doing
+- fixing bugs
+- more tests
+
+---
+
+### Week 9 - meeting #11
+
+- Participant: everybody
+- Date: Wednesday, March 24, 2021
+- Time: 8:00 pm
+
+#### What we have been doing
+- Testings
+- Finalize feature 5
+
+#### What we will doing
+- fixing bugs
+- more tests
+---
