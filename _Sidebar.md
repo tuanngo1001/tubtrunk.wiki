@@ -5,6 +5,7 @@
 - Diagrams
   - [[System Architecture Design]]
   - [[Class Diagram]]
+  - [[EER Diagram]]
   - [[User Story Diagrams]]
 - Testing Plan
   - [[Testing Plan]]
