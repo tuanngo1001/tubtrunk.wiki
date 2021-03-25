@@ -1,1 +1,1 @@
-[Testing Plan Document](https://github.com/tuanngo1001/tubtrunk/blob/develop/Test_Plan.docx)
+[Testing Plan Document](https://github.com/tuanngo1001/tubtrunk/blob/main/Test_Plan.docx)
