@@ -87,6 +87,7 @@ Issue #21
 
 ![](https://github.com/tuanngo1001/tubtrunk/blob/develop/Diagrams/us21.png)
 
+### Feature 5: Leaderboard/Achievement
 ##### As a user, I want to view the community leaderboard
 Issue #16
 
