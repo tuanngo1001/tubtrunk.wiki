@@ -1,1 +1,1 @@
-![class-diagram](https://github.com/tuanngo1001/tubtrunk/blob/develop/Diagrams/Class_Diagram.png)
+![class-diagram](https://github.com/tuanngo1001/tubtrunk/blob/main/Diagrams/Class_Diagram.png)
