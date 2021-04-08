@@ -10,3 +10,4 @@
 - Testing Plan
   - [[Testing Plan]]
   - Github Actions for CI
+- [[Coding Style and Naming Convention]]
