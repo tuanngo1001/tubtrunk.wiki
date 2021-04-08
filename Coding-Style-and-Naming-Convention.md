@@ -4,6 +4,7 @@
 
 ### Naming Convention:
 - filename: snake_case
+- class name: PascalCase
 - variables name: camelCase
 - functions name: camelCase
 - constant name: camelCase
