@@ -187,4 +187,34 @@
 #### What we will doing
 - fixing bugs
 - more tests
+
 ---
+
+### Week 10 - meeting #12
+- Participant: everybody
+- Date: Sunday, April 4, 2021
+- Time: 9:00 pm
+
+#### What we have been doing
+- Acceptance Testings
+- Doing improvements
+
+#### What we will doing
+- fixing bugs
+- finish tests
+- Resolve all issues
+
+---
+
+### Week 11 - meeting #13
+- Participant: everybody
+- Date: Sunday, April 7, 2021
+- Time: 8:00 pm
+
+#### What we have been doing
+- Resolve all issues
+
+#### What we will doing
+- project presentation
+- sprint 4 evaluation
+
