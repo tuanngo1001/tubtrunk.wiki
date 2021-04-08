@@ -1,5 +1,5 @@
 - [[Home]]
-- Meetings
+- Meetings Minute
   - [[Team Meetings]]
   - [[Customer Meetings]]
 - Diagrams
